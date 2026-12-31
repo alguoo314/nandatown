@@ -4,7 +4,7 @@ seed: 42
 agents:
   - name: ballot-box
     role: ballot_box
-    config: {choices: [apricot, plum], close_after: 3.0}
+    config: {choices: [apricot, plum], close_after: 0.15}
   - name: voter-1
     role: voter
     config: {choice: apricot}
